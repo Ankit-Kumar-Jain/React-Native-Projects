@@ -1,0 +1,27 @@
+{
+  "expo": {
+    "name": "StreamList",
+    "slug": "streamlist",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "dark",
+    "newArchEnabled": true,
+    "splash": {
+      "backgroundColor": "#131313",
+      "resizeMode": "contain"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "userInterfaceStyle": "dark"
+    },
+    "android": {
+      "userInterfaceStyle": "dark",
+      "adaptiveIcon": {
+        "backgroundColor": "#131313"
+      }
+    },
+    "web": {
+      "bundler": "metro"
+    }
+  }
+}
